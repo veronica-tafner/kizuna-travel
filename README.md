@@ -31,22 +31,18 @@ Additional interactive features include:
 ## Project Structure
 
 kizuna-travel/
-│
-├── images/
-│   └── Destination and itinerary images
-│
-├── index.html
-├── destinations.html
-├── japan.html
-├── south-korea.html
-├── china.html
-├── thailand.html
-├── about.html
-├── contact.html
-│
-├── style.css
-├── script.js
-└── README.md
+- images
+- index.html
+- destinations.html
+- japan.html
+- south-korea.html
+- china.html
+- thailand.html
+- about.html
+- contact.html
+- style.css
+- script.js
+- README.md
 
 ## How to Access the Website
 
