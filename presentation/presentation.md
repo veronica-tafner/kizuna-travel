@@ -53,4 +53,27 @@ The website is organised into eight HTML pages:
 
 A consistent navigation menu allows visitors to move easily between the main sections of the website.
 
+---
+
+## Visual Identity and Design Choices
+
+The visual identity of Kizuna Travel aims to create a calm, elegant and welcoming atmosphere.
+
+### Colour Palette
+- **Navy blue (#1f355e):** used for headings, buttons and the footer.
+- **Light blue (#e8edf3):** used for hero sections.
+- **Warm off-white (#f4f1ea):** used as the main background colour.
+- **White:** used for content cards and navigation areas.
+
+### Typography
+Verdana is used as the main typeface to ensure readability and consistency.
+
+### Layout
+- Flexbox is used to organise destination cards and content sections.
+- Rounded corners and subtle shadows create a consistent visual style.
+- Images help visitors discover each destination.
+- Responsive layouts adapt the website to smaller screens.
+
+The overall design combines simplicity ans readability.
+
 The pages share a common header, navigation menu and footer.
