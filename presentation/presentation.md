@@ -94,3 +94,21 @@ Each country has a dedicated webpage featuring three sample travel itineraries.
 Visitors can interact with the itinerary buttons to display or hide the detailed travel plans.
 
 The itineraries include different destinations and trip durations, offering inspiration for different types of journeys.
+
+---
+
+## HTML Structure
+
+The website is developed using HTML5, which provides the structure and content of each webpage.
+
+Semantic HTML elements are used to organise the content and make the website easier to understand and maintain.
+
+Examples that can be found in the code are:
+- **<header>**: title and navigation.
+- **<nav>**: links to the main pages.
+- **<main>**: main content of each page.
+- **<section>**: groups related content.
+- **<article>**: individual destination cards.
+- **<footer>**: website's footer information.
+
+The pages are connected through internal links, allowing visitors to navigate between the different sections of the website.
