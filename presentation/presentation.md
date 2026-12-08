@@ -77,3 +77,20 @@ Verdana is used as the main typeface to ensure readability and consistency.
 The overall design combines simplicity ans readability.
 
 The pages share a common header, navigation menu and footer.
+
+---
+
+## Destinations and Travel Itineraries
+
+Kizuna Travel focuses on four main Asian destinations:
+
+- **Japan:** modern cities, traditional temples and natural landscapes.
+- **South Korea:** contemporary pop culture, historical sites and beautiful scenery.
+- **China:** ancient heritage, major cities and cultural attractions.
+- **Thailand:** vibrant cities, historical landmarks and tropical destinations.
+
+Each country has a dedicated webpage featuring three sample travel itineraries.
+
+Visitors can interact with the itinerary buttons to display or hide the detailed travel plans.
+
+The itineraries include different destinations and trip durations, offering inspiration for different types of journeys.
