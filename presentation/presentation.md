@@ -104,11 +104,11 @@ The website is developed using HTML5, which provides the structure and content o
 Semantic HTML elements are used to organise the content and make the website easier to understand and maintain.
 
 Examples that can be found in the code are:
-- '<header>': title and navigation.
-- '<nav>': links to the main pages.
-- '<main>': main content of each page.
-- '<section>': groups related content.
-- '<article>': individual destination cards.
-- '<footer>': website's footer information.
+- **header**: title and navigation.
+- **nav**: links to the main pages.
+- **main**: main content of each page.
+- **section**: groups related content.
+- **article**: individual destination cards.
+- **footer**: website's footer information.
 
 The pages are connected through internal links, allowing visitors to navigate between the different sections of the website.
