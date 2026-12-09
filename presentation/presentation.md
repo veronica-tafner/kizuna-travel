@@ -176,3 +176,36 @@ The website files are stored in a public GitHub repository, which contains the H
 The published website is available at: https://veronica-tafner.github.io/kizuna-travel/
 
 The repository also includes a README file describing the project, its structure and the technologies used.
+
+---
+
+## Development Process and Challenges
+
+The website was developed step by step, starting with the main HTML pages and gradually adding styling and interactive features.
+
+### Development Process
+- Created the main HTML pages and navigation structure.
+- Developed a shared CSS stylesheet.
+- Added JavaScript features to improve interactivity.
+- Organised images and other project resources into folders.
+- Uploaded the files from Visual Studio Code to GitHub and published the website using GitHub Pages.
+
+### Main Challenges
+- Understanding how HTML, CSS and JavaScript work together.
+- Working on the Javadcript features
+- Understanding what details to include and exclude
+- Understanding how GitHub worked at the beginning
+
+---
+
+## AI Tools and Acknowledgements
+
+Artificial intelligence was used as a supporting tool during the development of this project.
+
+Examples of usage:
+- Developing the Javascript sheet in the correct way
+- Correcting mistakes made
+
+---
+
+### Thank you for your attention!
