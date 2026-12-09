@@ -112,3 +112,67 @@ Examples that can be found in the code are:
 - **footer**: website's footer information.
 
 The pages are connected through internal links, allowing visitors to navigate between the different sections of the website.
+
+---
+
+## CSS
+
+CSS is used to control the website's appearance, layout and visual consistency.
+
+The stylesheet, `style.css`, contains the rules shared across all webpages.
+
+### Main CSS Features
+
+- **Flexbox:** organises destination cards and content sections.
+- **Hover effects:** provide visual feedback when visitors interact with links and buttons.
+- **Cards and shadows:** create a consistent layout for destinations and itineraries.
+- **Media queries:** adapt the layout to smaller screens.
+- **Transitions:** make certain visual changes smoother.
+
+### Responsive Design
+
+The website uses a media query with a breakpoint at 768px.
+
+On smaller screens:
+- Navigation links are displayed vertically.
+- Destination cards are arranged in a single column.
+- Country sections and hero areas become vertically stacked.
+- Images adapt to the available screen width.
+
+These features help maintain readability and usability across different devices.
+
+---
+
+## JavaScript and Interactive Features
+
+JavaScript is used to add interactivity and improve the browsing experience.
+
+The website includes several interactive features:
+
+### 1. Interactive Itineraries
+Visitors can click a button to display or hide the detailed itinerary for each travel package.
+
+### 2. Contact Form
+The contact form uses JavaScript to display a confirmation message.
+
+### 3. Homepage Navigation
+The homepage includes an interactive button that redirects visitors to the Destinations page.
+
+### 4. Cookie Consent Banner
+Visitors can accept the cookie banner. Their choice is stored in the browser's local storage, so the banner remains hidden when they revisit the website using the same browser.
+
+All JavaScript functionality is contained in the `script.js` file, which is shared across the webpages.
+
+---
+
+## GitHub Pages and Website Publication
+
+The project is hosted on GitHub.
+
+### Repository
+The website files are stored in a public GitHub repository, which contains the HTML pages, CSS stylesheet, JavaScript file and images.
+
+### Online Access
+The published website is available at: https://veronica-tafner.github.io/kizuna-travel/
+
+The repository also includes a README file describing the project, its structure and the technologies used.
