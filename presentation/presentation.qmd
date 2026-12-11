@@ -1,0 +1,160 @@
+---
+title: "Kizuna Travel"
+subtitle: "Website Development Process"
+author: "Veronica Tafner"
+format:
+  revealjs:
+    theme: white
+    css: presentation.css
+    slide-number: true
+    transition: slide
+---
+
+## Introduction
+
+**Kizuna Travel** is a fictional travel agency website dedicated to Asian destinations.
+
+The project focuses on Japan, South Korea, China and Thailand.
+
+This presentation describes the different stages of the website development, from the initial research to the final corrections.
+
+---
+
+## Step 1: Research
+
+The first step was researching travel agencies and their websites.
+
+- I explored existing travel agency websites.
+- I analyse their layouts and services.
+- I collected ideas and inspiration for my own project and the itineraries.
+
+The aim was to understand how travel agencies present their services and attract potential customers.
+
+---
+
+## Step 2: Choosing the Destinations and Planning the Website
+
+After the initial research, I decided on the four destinations:
+
+- Japan
+- South Korea
+- China
+- Thailand
+
+I also planned the website structure and decided which pages to include:
+
+- Home
+- Destinations
+- Four destination pages
+- About Us
+- Contact
+
+I wanted the navigation to be simple and easy to use.
+
+---
+
+## Step 3: Creating the Homepage
+
+I started the actual development by creating the homepage.
+
+First, I worked on the HTML structure, organising the different sections of the page.
+
+Then, I created the CSS stylesheet to define the initial visual appearance.
+
+I added the navigation menu, the main introduction and the sections presenting the travel destinations.
+
+---
+
+## Step 4: Adding Images to the Homepage
+
+Once the basic homepage structure was ready, I added images representing the four destinations.
+
+I also organised the images within the destination cards.
+
+---
+
+## Step 5: Creating the Four Destination Pages
+
+Next, I created a separate page for each destination:
+
+- Japan
+- South Korea
+- China
+- Thailand
+
+At this stage, I focused on the HTML structure, destination descriptions and images.
+
+The travel itineraries were not included yet: they were added later during the JavaScript development stage.
+
+---
+
+## Step 6: Creating the About Us Page
+
+After completing the destination pages, I created the About Us page.
+
+This page introduces Kizuna Travel as a fictional travel agency and explains its identity and approach to travelling.
+
+---
+
+## Step 7: Developing the JavaScript Features
+
+The next stage was implementing the interactive elements using JavaScript.
+
+I started by creating the contact form and its confirmation message.
+
+Then, I worked on the travel itineraries:
+
+- Initially, visitors could open the itineraries.
+- Afterwards, I modified the code to allow them to close them as well.
+
+Finally, I implemented the cookie consent banner.
+
+---
+
+## Step 8: Improving the Visual Design
+
+After implementing the main website features, I decided to revise the CSS.
+
+I was not completely satisfied with the original colour palette, which used a rather dark navy blue.
+
+I therefore introduced a softer colour scheme, with lighter blue tones and warm off-white backgrounds.
+
+I also made further adjustments to improve the consistency and overall appearance of the website.
+
+---
+
+## Step 9: Final Corrections and Organisation
+
+The final stage involved reviewing the entire website.
+
+I focused on:
+
+- Correcting mistakes and fixing errors.
+- Checking the different pages.
+- Connecting the pages through internal links.
+- Checking the navigation menu.
+- Testing the interactive elements.
+- Making sure the website had a consistent structure and appearance.
+
+After these corrections, the website was ready for publication.
+
+---
+
+## Final Result
+
+Kizuna Travel became a multi-page website presenting four Asian destinations.
+
+The final project includes:
+
+- A homepage and destination overview.
+- Four individual destination pages.
+- An About Us page.
+- A Contact page.
+- Interactive travel itineraries.
+- A contact form and cookie consent banner.
+
+The website was published using **GitHub**.
+
+---
+
+### Thank you!

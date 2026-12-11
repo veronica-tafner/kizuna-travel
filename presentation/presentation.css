@@ -1,0 +1,86 @@
+/* KIZUNA TRAVEL - PRESENTATION */
+
+/* 1. GENERAL PRESENTATION STYLE*/
+
+.reveal-viewport {
+    background-color: #f4f1ea;
+}
+
+.reveal {
+    color: #1f355e;
+    font-family: Verdana, sans-serif;
+    font-size: 24px;
+}
+
+/* 2. HEADINGS */
+
+.reveal h1,
+.reveal h2,
+.reveal h3 {
+    color: #1f355e;
+    font-family: Verdana, sans-serif;
+    font-weight: bold;
+    text-transform: none;
+}
+
+.reveal h1 {
+    font-size: 2.2em;
+}
+
+.reveal h2 {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+
+.reveal h3 {
+    font-size: 1.1em;
+}
+
+/* 3. PARAGRAPHS AND LISTS */
+
+.reveal p,
+.reveal li {
+    font-size: 0.75em;
+    line-height: 1.6;
+}
+
+.reveal ul {
+    display: block;
+}
+
+.reveal li {
+    margin-bottom: 10px;
+}
+
+/* 4. LINKS */
+
+.reveal a {
+    color: #496b9a;
+    text-decoration: none;
+}
+
+.reveal a:hover {
+    color: #1f355e;
+    text-decoration: underline;
+}
+
+/* 5. EMPHASIS */
+
+.reveal strong {
+    color: #1f355e;
+}
+
+/* 6. SLIDE BACKGROUND AND SPACING */
+
+.reveal .slides section {
+    background-color: #f4f1ea;
+    padding: 25px;
+}
+
+/* 7. SLIDE NUMBERS */
+
+.reveal .slide-number {
+    color: #1f355e;
+    background-color: transparent;
+    font-size: 14px;
+}
