@@ -30,7 +30,7 @@ Additional interactive features include:
 
 ## Project Structure
 
-kizuna-travel/
+kizuna-travel:
 - images
 - index.html
 - destinations.html
@@ -43,6 +43,7 @@ kizuna-travel/
 - style.css
 - script.js
 - README.md
+- LICENSE
 
 ## How to Access the Website
 
@@ -55,6 +56,22 @@ Kizuna Travel is a fictional project developed for educational purposes. It does
 ## Image Credits
 
 All the images used comes from pexel.com
+- https://www.pexels.com/photo/serene-japanese-zen-garden-reflection-29537707/
+- https://www.pexels.com/photo/traditional-chinese-bridge-with-reflective-lake-33672140/
+- https://www.pexels.com/photo/the-ayutthaya-historical-park-in-thailand-8821868/
+- https://www.pexels.com/photo/scenic-view-of-jeju-island-lighthouse-and-coastline-39888197/
+- https://www.pexels.com/photo/majestic-view-of-mount-fuji-with-cityscape-33341991/
+- https://www.pexels.com/photo/vibrant-torii-gates-pathway-in-fushimi-inari-kyoto-29537651/
+- https://www.pexels.com/photo/flowering-tree-2187298/
+- https://www.pexels.com/photo/springtime-city-street-with-cherry-blossoms-37264064/
+- https://www.pexels.com/photo/peaceful-korean-landscape-with-ancient-observatory-29373794/
+- https://www.pexels.com/photo/historic-bulguksa-temple-in-gyeongju-south-korea-33659841/
+- https://www.pexels.com/photo/stunning-beijing-skyline-at-dusk-36541875/
+- https://www.pexels.com/photo/shanghai-pudong-skyline-at-night-37011820/
+- https://www.pexels.com/photo/traditional-chinese-architecture-in-mountain-valley-29767803/
+- https://www.pexels.com/photo/facade-of-brown-concrete-temple-13022844/
+- https://www.pexels.com/photo/magnificent-pagodas-at-doi-inthanon-national-park-thailand-36125734/
+- https://www.pexels.com/photo/serene-beach-landscape-with-vibrant-ocean-view-36647555/
 
 ## Use of Artificial Intelligence
 
